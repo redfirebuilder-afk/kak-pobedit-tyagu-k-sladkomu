@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redfirebuilder-afk.github.io/kak-pobedit-tyagu-k-sladkomu/sitemap.xml
